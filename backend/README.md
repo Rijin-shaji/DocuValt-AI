@@ -6,7 +6,7 @@ A multi-tenant Retrieval-Augmented Generation (RAG) API platform. Companies uplo
 
 Most RAG demos are single-user prototypes. KnowledgeSilo is built the way a real SaaS product would be: strict tenant data isolation, API-key authentication, per-key rate limiting, async background processing, automated tests, and CI/CD — not just "does the chatbot answer questions," but "would this survive being handed to another engineering team."
 
-## Architecture
+# Architecture
 
 - **FastAPI** — async Python API framework
 - **PostgreSQL + pgvector** — tenant data, API keys, and document embeddings, with native vector similarity search
